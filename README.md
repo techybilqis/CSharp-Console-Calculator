@@ -40,11 +40,10 @@ This project was developed to put fundamental C# concepts into practice.
 | Data Types | Using `int`, `decimal`, `string` and `bool`. |
 | Operators | Performing arithmetic and logical operations. |
 | Conditional Statements | Using `if`, `else` and `switch` to control program execution. |
-| Loops | Using `while`, `for` and `foreach` to repeat operations and display menu options. |
+| Loops | Using `while` to repeat operations. |
 | Methods | Breaking the application into smaller, reusable methods. |
 | Method Parameters | Passing numbers and operation selections between methods. |
 | Return Values | Returning calculation results from arithmetic methods. |
-| Arrays | Storing menu options for dynamic display. |
 | Input and Output | Using `Console.ReadLine()`, `Console.WriteLine()` and `Console.Write()`. |
 | Input Validation | Using `int.TryParse()` and `decimal.TryParse()` to validate user input. |
 | Flow Control | Using `break`, `continue` and `return`. |
